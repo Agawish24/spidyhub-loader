@@ -1,0 +1,6 @@
+{
+  "version": "3.5.0",
+  "build_kind": "game-client-unverified",
+  "bundle_sha256": "52a39c385f6ff2515e68bcbec005123ef71579b34bf8f7fc9d2224046e87d67b",
+  "bundle_path": "releases/52a39c385f6ff2515e68bcbec005123ef71579b34bf8f7fc9d2224046e87d67b/SpidyHub.lua"
+}
