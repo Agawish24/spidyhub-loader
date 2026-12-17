@@ -1,6 +1,6 @@
 # SpidyHub loader
 
-Keyless distribution of the generated SpidyHub runtime, version 3.7.7.
+Keyless distribution of the generated SpidyHub runtime, version 3.7.8.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/loader.lua"))()
