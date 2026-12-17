@@ -1,5 +1,5 @@
 -- Luau · loader.lua · SpidyHub public distribution · Potassium
-local source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/8de1eeaeb686c18ae1b5b26af5b3a034ec186fcac26984243285417765a1a738/SpidyHub.lua")
+local source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/8cea01e323d91aa5da0a87f6599273d45757d174f1aa854939a23ec231513c20/SpidyHub.lua")
 assert(type(source) == "string" and #source > 0, "SpidyHub download was empty")
 local run, problem = loadstring(source, "@SpidyHub")
 assert(run, problem)
