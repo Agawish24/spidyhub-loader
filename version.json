@@ -1,6 +1,6 @@
 {
-  "version": "3.7.2",
+  "version": "3.7.3",
   "build_kind": "game-client-unverified",
-  "bundle_sha256": "8cea01e323d91aa5da0a87f6599273d45757d174f1aa854939a23ec231513c20",
-  "bundle_path": "releases/8cea01e323d91aa5da0a87f6599273d45757d174f1aa854939a23ec231513c20/SpidyHub.lua"
+  "bundle_sha256": "ec8bff2ffbca50f5b7507a89b1a0a01f57f8d2385f2566bddcf7004aecce263e",
+  "bundle_path": "releases/ec8bff2ffbca50f5b7507a89b1a0a01f57f8d2385f2566bddcf7004aecce263e/SpidyHub.lua"
 }
