@@ -1,6 +1,6 @@
 # SpidyHub loader
 
-Keyless distribution of the generated SpidyHub runtime, version 3.7.16.
+Keyless distribution of the generated SpidyHub runtime, version 3.7.17.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/loader.lua"))()
@@ -16,6 +16,14 @@ No account tokens, Discord setup, or license keys are required.
 The loader uses an immutable runtime path so cached loaders can still load their
 matching release. Old releases are retained. The SHA256 is a release identifier;
 the client relies on HTTPS and does not independently verify it.
+
+This release reports activity to the SpidyHub control service at startup and
+approximately every five minutes: Roblox username/UserId, experience ID, runtime
+version and random installation/launch IDs. Installation IDs are hashed on the
+server. No hardware fingerprint is collected. Activity counts are estimates;
+client-side bans can be bypassed and do not affect the Roblox account itself.
+Only updated clients are counted. The service uses a Free plan and backs off
+during outages; it does not upgrade billing automatically.
 
 Distribution does not establish live gameplay verification. The current build is
 classified as `game-client-unverified`.
