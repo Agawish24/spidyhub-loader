@@ -1,6 +1,6 @@
 -- SpidyHub public loader
 local ok, result = pcall(function()
-    local source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/c6b57c237104f9456f66a86018fa53eb3b1769aeaaee4b394270bf6dcbbd6c4b/SpidyHub.lua")
+    local source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/a81a3697756d679f597cdb2e4203e436bafe3e018f8ee22549fc6f4451eeb6a0/SpidyHub.lua")
     assert(type(source) == "string" and #source > 0)
     local run = assert(loadstring(source, "@SpidyHub"))
     if type(writefile) == "function" and type(makefolder) == "function" then
