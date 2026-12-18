@@ -1,6 +1,6 @@
 # SpidyHub loader
 
-Keyless distribution of the generated SpidyHub runtime, version 3.7.18.
+Keyless distribution of the generated SpidyHub runtime, version 3.7.19.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/loader.lua"))()
@@ -27,3 +27,5 @@ during outages; it does not upgrade billing automatically.
 
 Distribution does not establish live gameplay verification. The current build is
 classified as `game-client-unverified`.
+
+Based on Prometheus by Elias Oelschner, https://github.com/prometheus-lua/Prometheus
