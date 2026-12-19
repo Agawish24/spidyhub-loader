@@ -15,7 +15,13 @@ No account tokens, Discord setup, or license keys are required.
 
 The loader uses an immutable runtime path so cached loaders can still load their
 matching release. Old releases are retained. The SHA256 is a release identifier;
-the client relies on HTTPS and does not independently verify it.
+the client relies on HTTPS and does not independently verify it. The loader caches
+each release separately on supported executors and checks its byte count and
+compilability before reuse. Local cache files have the same trust as other local
+executor scripts; these checks are not cryptographic integrity verification.
+A progress panel appears before the runtime download begins.
+Cache misses use jsDelivr first and fall back to GitHub on download failure or
+an unexpected response size. No user or account data is sent to the CDN.
 
 This release reports activity to the SpidyHub control service at startup and
 approximately every five minutes: Roblox username/UserId, experience ID, runtime
