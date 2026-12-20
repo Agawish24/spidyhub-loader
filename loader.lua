@@ -35,7 +35,7 @@ local ok, result = pcall(function()
             progress("Compiling cached release")
             yieldFrame()
             local compileOK, compiled = pcall(loadstring, cached, "@SpidyHub")
-            if compileOK and type(compiled) == "function" then run = compiled end
+            if compileOK and type(compiled) == "function" then run = compiled; source = cached end
         end
     end
     if not run then
@@ -58,10 +58,12 @@ local ok, result = pcall(function()
                 pcall(makefolder, "SpidyHub")
                 pcall(makefolder, "SpidyHub/dist")
                 writefile(cachePath, source)
-                -- Retain the established offline/startup-loader location.
-                writefile("SpidyHub/dist/SpidyHub.lua", source)
             end)
         end
+    end
+    -- Continuation/reconnect must read this release even on an exact cache hit.
+    if type(writefile) == "function" and type(source) == "string" then
+        pcall(writefile, "SpidyHub/dist/SpidyHub.lua", source)
     end
     progress("Initializing release")
     yieldFrame()
