@@ -1,7 +1,7 @@
 {
-  "version": "3.7.101",
+  "version": "3.7.102",
   "build_kind": "game-client-unverified",
-  "bundle_sha256": "dd2bfc062e5bfe94836189d61fe01e44dc17ed548fb6fa0d3aec9813c474788a",
-  "bundle_path": "releases/dd2bfc062e5bfe94836189d61fe01e44dc17ed548fb6fa0d3aec9813c474788a/SpidyHub.lua",
+  "bundle_sha256": "a54446446f9c89de52223188dc7bf69c4596dc9fb744ec1854f2568c786076cb",
+  "bundle_path": "releases/a54446446f9c89de52223188dc7bf69c4596dc9fb744ec1854f2568c786076cb/SpidyHub.lua",
   "protection": "luau-dispatch-prometheus-v1"
 }
