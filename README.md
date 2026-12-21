@@ -1,3 +1,23 @@
+# SpidyHub test channel
+
+Candidate 3.7.116, pinned to commit `f4a6fcc14fa0c25d4d072bd8567b728e21ab6692`.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/testing/loader.lua"))()
+```
+
+This testing branch does not update the production main loader. Gameplay acceptance
+is still required before promotion. It uses the same account settings, receipts and
+continuation cache as production; it is not a separate profile or game session.
+Run only when ready to replace the current runtime. Restart using the production
+loadstring to return to the released version. Do not merge this branch into main;
+promote the original accepted candidate instead.
+
+The original candidate distribution notice follows. Its main loadstring is the
+production entrypoint, not this test entrypoint.
+
+---
+
 # SpidyHub loader
 
 Keyless distribution of the generated SpidyHub runtime, version 3.7.116.

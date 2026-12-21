@@ -3,5 +3,10 @@
   "build_kind": "game-client-unverified",
   "bundle_sha256": "9c61d7cd6c8720a2e7531c7c9b47c54466f2687713751db3c61fa1ffd0bd2824",
   "bundle_path": "releases/9c61d7cd6c8720a2e7531c7c9b47c54466f2687713751db3c61fa1ffd0bd2824/SpidyHub.lua",
-  "protection": "luau-dispatch-prometheus-v1"
+  "protection": "luau-dispatch-prometheus-v1",
+  "channel": "testing",
+  "candidate_commit": "f4a6fcc14fa0c25d4d072bd8567b728e21ab6692",
+  "bundle_bytes": 4942961,
+  "bundle_url": "https://raw.githubusercontent.com/Agawish24/spidyhub-loader/f4a6fcc14fa0c25d4d072bd8567b728e21ab6692/releases/9c61d7cd6c8720a2e7531c7c9b47c54466f2687713751db3c61fa1ffd0bd2824/SpidyHub.lua",
+  "acceptance": "pending; see private candidate ledger"
 }
