@@ -7,7 +7,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-lo
 ```
 
 This testing branch does not update the production main loader. Gameplay acceptance
-is still required before promotion. It uses the same account settings, receipts and
+is required before promotion. It uses the same account settings, receipts and
 continuation cache as production; it is not a separate profile or game session.
 Run only when ready to replace the current runtime. Restart using the production
 loadstring to return to the released version. Do not merge this branch into main;
