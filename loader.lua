@@ -1,6 +1,6 @@
 -- SpidyHub public loader: immutable release cache; HTTPS on a cache miss.
-local cachePath = "SpidyHub/dist/6bff4e23ff0704c7daf3867a2bf856a02cd911115b0e7bf45c656a2b6dca097e.lua"
-local expectedBytes = 4971063
+local cachePath = "SpidyHub/dist/32315f6b9901b31a1f48d37c3b1cbfdabee903cfcc146555dcd8e441c7317ee1.lua"
+local expectedBytes = 4982612
 local panel, caption
 local stage = "Checking release cache"
 local function progress(value)
@@ -41,13 +41,13 @@ local ok, result = pcall(function()
     if not run then
         progress("Downloading release · please wait")
         yieldFrame()
-        local fetched, body = pcall(function() return game:HttpGet("https://cdn.jsdelivr.net/gh/Agawish24/spidyhub-loader@main/releases/6bff4e23ff0704c7daf3867a2bf856a02cd911115b0e7bf45c656a2b6dca097e/SpidyHub.lua") end)
+        local fetched, body = pcall(function() return game:HttpGet("https://cdn.jsdelivr.net/gh/Agawish24/spidyhub-loader@main/releases/32315f6b9901b31a1f48d37c3b1cbfdabee903cfcc146555dcd8e441c7317ee1/SpidyHub.lua") end)
         if fetched and type(body) == "string" and #body == expectedBytes then
             source = body
         else
             progress("Downloading release · GitHub fallback")
             yieldFrame()
-            source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/6bff4e23ff0704c7daf3867a2bf856a02cd911115b0e7bf45c656a2b6dca097e/SpidyHub.lua")
+            source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/32315f6b9901b31a1f48d37c3b1cbfdabee903cfcc146555dcd8e441c7317ee1/SpidyHub.lua")
         end
         assert(type(source) == "string" and #source == expectedBytes)
         progress("Compiling release")
