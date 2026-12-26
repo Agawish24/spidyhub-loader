@@ -41,13 +41,13 @@ local ok, result = pcall(function()
     if not run then
         progress("Downloading release · please wait")
         yieldFrame()
-        local fetched, body = pcall(function() return game:HttpGet("https://cdn.jsdelivr.net/gh/Agawish24/spidyhub-loader@main/releases/536712081536a387cc242768cd9bbd98550f406e0be8bb8757c44acdd40511f9/SpidyHub.lua") end)
+        local fetched, body = pcall(function() return game:HttpGet("https://cdn.jsdelivr.net/gh/Agawish24/spidyhub-loader@ff018641a2e0e29a4d9df29c616b979580933739/releases/536712081536a387cc242768cd9bbd98550f406e0be8bb8757c44acdd40511f9/SpidyHub.lua") end)
         if fetched and type(body) == "string" and #body == expectedBytes then
             source = body
         else
             progress("Downloading release · GitHub fallback")
             yieldFrame()
-            source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/releases/536712081536a387cc242768cd9bbd98550f406e0be8bb8757c44acdd40511f9/SpidyHub.lua")
+            source = game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/ff018641a2e0e29a4d9df29c616b979580933739/releases/536712081536a387cc242768cd9bbd98550f406e0be8bb8757c44acdd40511f9/SpidyHub.lua")
         end
         assert(type(source) == "string" and #source == expectedBytes)
         progress("Compiling release")
