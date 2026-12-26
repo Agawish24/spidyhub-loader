@@ -1,12 +1,12 @@
 {
-  "version": "3.7.139",
+  "version": "3.7.140",
   "build_kind": "game-client-unverified",
-  "bundle_sha256": "474bbc7ddba933fc6cb7fef91665f2803cf0dc7d3abc3619246b717f5427b141",
-  "bundle_path": "releases/474bbc7ddba933fc6cb7fef91665f2803cf0dc7d3abc3619246b717f5427b141/SpidyHub.lua",
+  "bundle_sha256": "89dbb4b1ad7cba86d5c00d7e995181609dab86d295a24eeb461cb60c6ba170f4",
+  "bundle_path": "releases/89dbb4b1ad7cba86d5c00d7e995181609dab86d295a24eeb461cb60c6ba170f4/SpidyHub.lua",
   "protection": "luau-dispatch-prometheus-v1",
   "channel": "testing",
-  "candidate_commit": "cb5a8ef038fc110ba17ffac105e22ff6a4809524",
-  "bundle_bytes": 5203479,
-  "bundle_url": "https://raw.githubusercontent.com/Agawish24/spidyhub-loader/cb5a8ef038fc110ba17ffac105e22ff6a4809524/releases/474bbc7ddba933fc6cb7fef91665f2803cf0dc7d3abc3619246b717f5427b141/SpidyHub.lua",
+  "candidate_commit": "f45a5a28dde419fbb00e408c15181b16a4f57496",
+  "bundle_bytes": 5218753,
+  "bundle_url": "https://raw.githubusercontent.com/Agawish24/spidyhub-loader/f45a5a28dde419fbb00e408c15181b16a4f57496/releases/89dbb4b1ad7cba86d5c00d7e995181609dab86d295a24eeb461cb60c6ba170f4/SpidyHub.lua",
   "acceptance": "Not evaluated by channel preparation; see candidate acceptance ledger"
 }
