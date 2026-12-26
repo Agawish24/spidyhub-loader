@@ -1,6 +1,6 @@
 # SpidyHub test channel
 
-Candidate 3.7.133, pinned to commit `ec71de7f1e2d2ff8c734199b056c789c3e7e3a12`.
+Candidate 3.7.134, pinned to commit `04756e03ca885b4e67059f3935c4478ff2af4a4e`.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/testing/loader.lua"))()
@@ -20,7 +20,7 @@ production entrypoint, not this test entrypoint.
 
 # SpidyHub loader
 
-Keyless distribution of the generated SpidyHub runtime, version 3.7.133.
+Keyless distribution of the generated SpidyHub runtime, version 3.7.134.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Agawish24/spidyhub-loader/main/loader.lua"))()
